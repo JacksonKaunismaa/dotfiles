@@ -22,7 +22,7 @@ Don't spawn multiple agents to edit the same file concurrently — `Edit` requir
 
 Skills are workflows you execute; agents are delegation to external tools.
 
-For large context (PDFs, >100KB codebases, multi-file comparison), spawn a Claude subagent — both `claude-sonnet-4-6[1m]` and `claude-opus-4-6[1m]` have 1M token windows.
+For large context (PDFs, >100KB codebases, multi-file comparison), spawn a Claude subagent on a 1M-context model (the `[1m]` variants, e.g. `fable[1m]`, which this setup already runs).
 
 ```
 Need delegation?

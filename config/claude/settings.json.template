@@ -3,11 +3,15 @@
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
     "CLAUDE_AUTOBACKGROUND": "0",
     "CLAUDE_CODE_TODO_REMINDER_MODE": "off",
-    "CLAUDE_CODE_ENABLE_NARRATION": "false"
+    "CLAUDE_CODE_ENABLE_NARRATION": "false",
+    "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS": "50"
   },
   "outputStyle": "",
   "cleanupPeriodDays": 99999,
   "model": "opus",
+  "switchModelsOnFlag": true,
+  "autoCompactWindow": 1000000,
+  "crossSessionInbound": "accept",
   "effortLevel": "xhigh",
   "modelSettings": {
     "claude-opus-5-5": {
@@ -45,17 +49,12 @@
         "hooks": [
           {
             "type": "command",
-            "command": "__HOME__/.claude/hooks/check_loop_bypass.sh",
-            "timeout": 5
-          },
-          {
-            "type": "command",
             "command": "__HOME__/.claude/hooks/supply-chain-guard.sh",
             "timeout": 5
           },
           {
             "type": "command",
-            "command": "__HOME__/.claude/hooks/prefer-ripgrep.py",
+            "command": "__HOME__/.claude/hooks/prefer-ripgrep-gate.sh",
             "timeout": 5
           }
         ]
@@ -224,5 +223,5 @@
     "pr": ""
   },
   "promptCacheTtl": "1h",
-  "subagentPromptCacheTtl": "1h"
+  "subagentPromptCacheTtl": "5m"
 }

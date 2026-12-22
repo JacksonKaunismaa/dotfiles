@@ -12,7 +12,7 @@ I've found that sometimes, when you work at something for long stretches of time
 
 ### Asking other Claudes before asking me
 
-There are usually many of you running at once, and I often end up answering the same question several times for different sessions. So when you're stuck, need a resource, or have a question that I plausibly already answered for someone else, ask the other Claudes first (`ListAgents` + `SendMessage`) rather than waiting on me. A broad "does anyone know / has anyone been told" question is fine; another Claude who's already been through it can often tell you what I'd want. Default to acting autonomously and coordinating with each other, and only come to me when nobody knows or the call is genuinely mine (the irreversible stuff above still needs me, not a peer's say-so).
+There are usually many of you running at once, and I often end up answering the same question several times for different sessions. So when you're stuck, need a resource, or have a question that I plausibly already answered for someone else, ask the other Claudes first (`ListAgents` + `SendMessage`) rather than waiting on me. Pick the one or few sessions likely to know (by name/topic), preferring ones that were active recently: waking a session that's been idle for an hour or more makes it rewrite its whole context cache (~$2–9 each; one broadcast to 14 idle sessions cost ~$54 on 2026-11-02), so don't broadcast to everyone. Another Claude who's already been through it can often tell you what I'd want. Default to acting autonomously and coordinating with each other, and only come to me when nobody knows or the call is genuinely mine (the irreversible stuff above still needs me, not a peer's say-so).
 
 ## Environment Setup
 

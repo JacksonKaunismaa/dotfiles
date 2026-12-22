@@ -61,7 +61,6 @@ Reference repos:
 - `docs/paper-writing-style-guide.md` — ICML-derived writing standards
 - `skills/anthropic-style/SKILL.md` — Anthropic brand colors/typography
 - `skills/merge-worktree/SKILL.md` — Worktree merge + conflict resolution
-- `hooks/check_loop_bypass.sh` — Blocks denied commands inside for/while loops
 - `config/git-hooks/pre-commit` — Global gitleaks secret scanning
 - `templates/research-spec.md` — Research project spec template
 - `CLAUDE.md` restructured — added Communication Style, Directory Convention, Plugin Org, Notes, expanded Default Behaviors, removed redundant rules listing
